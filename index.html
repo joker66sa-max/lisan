@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#08090A">
 <title>لسان — داكن مالي</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#08090A; --surface:#111214; --surface2:#17191C; --surface3:#1E2126;
@@ -19,7 +16,7 @@
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:#000;color:var(--text);
-  font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,sans-serif;overscroll-behavior:none}
+  font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,"Helvetica Neue",Arial,sans-serif;overscroll-behavior:none}
 body{display:flex;align-items:center;justify-content:center}
 .app{position:relative;width:100%;max-width:430px;height:100dvh;max-height:932px;background:var(--bg);
   display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
@@ -27,7 +24,7 @@ body{display:flex;align-items:center;justify-content:center}
 
 /* ---------- header ---------- */
 header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;display:flex;align-items:center;gap:10px}
-.brand{font-family:Almarai,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.4px}
+.brand{font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:20px;letter-spacing:-.4px}
 .chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px;border-radius:999px;
   background:var(--surface2);border:1px solid var(--line);color:var(--muted);font-size:12px}
 .chip b{color:var(--text);font-weight:600}
@@ -55,7 +52,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
 .screen.active > *:nth-child(4){animation-delay:.14s}
 .screen.active > *:nth-child(5){animation-delay:.18s}
 
-.h1{font-family:Almarai,sans-serif;font-weight:800;font-size:26px;line-height:1.25;letter-spacing:-.5px;margin:6px 0 2px}
+.h1{font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:26px;line-height:1.25;letter-spacing:-.5px;margin:6px 0 2px}
 .sub{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:16px}
 .card.tight{padding:14px}
@@ -64,7 +61,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
 .row .grow{flex:1;min-width:0}
 .lbl{font-size:14px;font-weight:500}
 .hint{font-size:11.5px;color:var(--muted2);margin-top:3px}
-.big{font-family:Almarai,sans-serif;font-weight:800;font-size:34px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.big{font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:34px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
 
 /* toggles */
 .tg{width:44px;height:26px;border-radius:999px;background:var(--surface3);border:1px solid var(--line2);
@@ -122,7 +119,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
 .live-src{font-size:15px;color:var(--muted);direction:rtl;min-height:22px}
 .live-arrow{display:flex;align-items:center;gap:8px;margin:12px 0;color:var(--muted2);font-size:11px}
 .live-arrow .ln{flex:1;height:1px;background:var(--line)}
-.live-dst{font-family:Almarai,sans-serif;font-weight:800;font-size:29px;line-height:1.3;letter-spacing:-.6px;
+.live-dst{font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:29px;line-height:1.3;letter-spacing:-.6px;
   color:var(--text);direction:ltr;text-align:right;min-height:76px}
 .live-dst em{font-style:normal;color:var(--mint)}
 .alts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
@@ -146,7 +143,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
 /* setup */
 .steps{display:flex;flex-direction:column;gap:12px;margin:8px 0 4px}
 .step{display:flex;gap:14px;align-items:flex-start}
-.step .n{font-family:Almarai,sans-serif;font-weight:800;font-size:15px;color:var(--ink);background:var(--mint);
+.step .n{font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:15px;color:var(--ink);background:var(--mint);
   width:28px;height:28px;border-radius:10px;display:grid;place-items:center;flex:0 0 auto}
 .step .t{font-size:14px;font-weight:600}
 .step .d{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.55}
@@ -158,7 +155,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
   background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.035) 45%,rgba(255,255,255,.055));
   border:1px solid rgba(255,255,255,.14);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(0,0,0,.35), 0 6px 16px rgba(0,0,0,.35);
-  backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
   color:rgba(255,255,255,.88);transition:transform .16s var(--ease),background .2s var(--ease)}
 .glass-ico::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background:radial-gradient(120% 60% at 30% 0%,rgba(255,255,255,.16),rgba(255,255,255,0) 60%)}
@@ -203,7 +200,7 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
   transition:opacity .45s var(--ease),visibility .45s}
 #splash.gone{opacity:0;visibility:hidden;pointer-events:none}
 .sp-wrap{display:flex;flex-direction:column;align-items:center;gap:18px;transform:translateY(-6px)}
-.sp-logo{position:relative;direction:rtl;font-family:Almarai,sans-serif;font-weight:800;font-size:78px;
+.sp-logo{position:relative;direction:rtl;font-family:-apple-system,"SF Arabic","Segoe UI","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;font-weight:800;font-size:78px;
   line-height:1.15;color:var(--text)}
 .sp-big{display:block;clip-path:inset(0 0 100% 0);animation:spWipe .62s var(--ease) .06s forwards}
 @keyframes spWipe{to{clip-path:inset(0 0 -12% 0)}}
