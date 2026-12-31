@@ -382,6 +382,14 @@ header{flex:0 0 auto;padding:calc(env(safe-area-inset-top) + 14px) 20px 10px;dis
           <div class="step"><span class="n">٣</span><div><div class="t">جرّب أول جملة</div><div class="d">اكتب «إزيك» وشوف الترجمة بتتبني قدامك</div></div></div>
         </div>
       </div>
+      <div class="card" style="margin-top:12px">
+        <div class="hint">مثال سريع</div>
+        <div class="row" style="margin-top:10px">
+          <div class="grow"><div class="lbl">إزيك يا صاحبي</div><div class="hint">اللي بتكتبه إنت</div></div>
+          <span style="color:var(--mint);font-size:18px;padding:0 6px">←</span>
+          <div class="grow" style="direction:ltr;text-align:left"><div class="lbl">How are you, buddy</div><div class="hint" style="text-align:left">اللي بيوصله هو</div></div>
+        </div>
+      </div>
       <div class="actions" style="margin-top:auto;margin-bottom:14px">
         <button class="btn">هعمله بعدين</button>
         <button class="btn primary" id="finishSetup">فعّل الكيبورد</button>
@@ -526,7 +534,7 @@ function countTo(el,to){
   clearInterval(el._t);
   el._t=setInterval(()=>{
     n+=step; if(n>=to){n=to;clearInterval(el._t);}
-    el.textContent=n+'٪';
+    el.textContent=String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d])+'٪';
   },22);
 }
 
